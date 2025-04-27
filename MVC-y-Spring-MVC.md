@@ -97,16 +97,15 @@ Spring MVC aplica también el patrón **Front Controller** a través de un compo
 - Redirige las solicitudes al controlador correspondiente.
 - Gestiona el flujo completo: recepción -> delegación -> generación de la vista.
 
-```mermaid
-graph TD
-    A[Cliente] -->|Petición HTTP| B(DispatcherServlet)
-    B --> C[HandlerMapping]
-    C --> D[Controlador (@Controller)]
-    D --> E[Modelo]
-    D --> F[Vista]
-    F -->|Respuesta| B
-    B -->|Respuesta HTTP| A
-```
+flowchart TD
+    A[Cliente] -->|Petición HTTP| DispatcherServlet
+    DispatcherServlet --> HandlerMapping
+    HandlerMapping --> Controlador
+    Controlador --> Modelo
+    Controlador --> Vista
+    Vista -->|Renderiza respuesta| DispatcherServlet
+    DispatcherServlet -->|Respuesta HTTP| A
+
 
 ### Flujo de trabajo en Spring MVC
 
