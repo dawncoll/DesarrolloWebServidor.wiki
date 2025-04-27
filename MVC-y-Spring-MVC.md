@@ -18,11 +18,11 @@ graph LR
     V -->|Muestra resultado| A
 ```
 
-### ⚠️ Nota importante sobre el "Modelo" en frameworks modernos
+### ⚠️ Nota importante sobre el "Modelo" en frameworks
 
-Aunque en el concepto original de MVC el **Modelo** representa toda la lógica de negocio, en la práctica, la mayoría de frameworks modernos (como Spring MVC) utilizan el término "modelo" para referirse principalmente a **estructuras de datos** utilizadas para transferir información a las vistas.
+Aunque en el concepto original de MVC el **Modelo** representa toda la lógica de negocio, en la práctica, la mayoría de frameworks (como Spring MVC) utilizan el término "modelo" para referirse principalmente a **estructuras de datos** utilizadas para transferir información a las vistas.
 
-La verdadera lógica de negocio suele estar encapsulada en capas inferiores (en arquitecturas por capas) o en servicios independientes (en arquitecturas de microservicios distribuidos).
+La verdadera lógica de negocio suele estar encapsulada en capas inferiores (en arquitecturas por capas) o en servicios independientes (en arquitecturas de microservicios distribuidos), etc.
 
 Esta evolución permite una organización más clara y modular de las aplicaciones, favoreciendo su mantenimiento y escalabilidad.
 
@@ -30,7 +30,7 @@ Esta evolución permite una organización más clara y modular de las aplicacion
 
 ## 🔹 Servlets en Java
 
-Un **Servlet** es un componente Java del lado servidor que procesa peticiones y genera respuestas dinámicamente. Actúa como intermediario entre el navegador del cliente y las bases de datos o aplicaciones en el servidor.
+Un **Servlet** es un componente Java del lado servidor que procesa peticiones y genera respuestas dinámicamente. Actúa como intermediario entre el navegador del cliente y las aplicaciones en el servidor.
 
 - **Ciclo de vida de un Servlet**: carga, inicialización (`init`), procesamiento de peticiones (`service`), destrucción (`destroy`).
 - **Propósito**: responder a peticiones HTTP, generar HTML, JSON u otro tipo de respuesta dinámica.
