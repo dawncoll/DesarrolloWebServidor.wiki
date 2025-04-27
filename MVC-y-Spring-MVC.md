@@ -129,5 +129,7 @@ public class HolaControlador {
     }
 }
 ```
-
+## Referencias adicionales:
+[Spring Web MVC](https://docs.spring.io/spring-framework/reference/web/webmvc.html)
+[GeeksGorGeeks Spring MVC](https://www.geeksforgeeks.org/spring-mvc-framework/)
 
