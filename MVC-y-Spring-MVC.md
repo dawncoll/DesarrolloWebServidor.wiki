@@ -130,16 +130,4 @@ public class HolaControlador {
 }
 ```
 
----
 
-## 🔹 Recursos consultados
-
-- [[Apuntes de DWES - apuntesfpinformatica.es](https://www.apuntesfpinformatica.es/apuntes-dwes)](https://www.apuntesfpinformatica.es/apuntes-dwes)
-- [[DWES 21/22 - aitor-medrano.github.io](https://aitor-medrano.github.io/dwes2122/)](https://aitor-medrano.github.io/dwes2122/)
-- [[Arquitectura Web - apuntesinformaticafp.com](https://www.apuntesinformaticafp.com/cursos/arquitectura_web.html#pagina-web)](https://www.apuntesinformaticafp.com/cursos/arquitectura_web.html#pagina-web)
-- [[DWES - IOC XTEC](https://ioc.xtec.cat/materials/FP/Recursos/fp_daw_m07_/web/fp_daw_m07_htmlindex/index.html)](https://ioc.xtec.cat/materials/FP/Recursos/fp_daw_m07_/web/fp_daw_m07_htmlindex/index.html)
-- [[Spring MVC Framework - GeeksForGeeks](https://www.geeksforgeeks.org/spring-mvc-framework/)](https://www.geeksforgeeks.org/spring-mvc-framework/)
-
----
-
-✨ **¡Ahora ya conoces cómo el patrón MVC y Spring MVC estructuran las aplicaciones web de manera eficiente!**
