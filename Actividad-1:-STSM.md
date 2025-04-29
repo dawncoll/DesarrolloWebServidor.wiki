@@ -67,7 +67,6 @@ A continuación se definen las funcionalidades implementadas mediante diagramas 
 
 ```mermaid
 sequenceDiagram
-
     Usuario->>Vista (seedstartermng.html): Solicita la página de gestión
     Vista->>Controlador: GET /seedstartermng
     Controlador->>Servicio: findAllSeedStarters()
