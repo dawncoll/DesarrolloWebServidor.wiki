@@ -48,7 +48,7 @@ classDiagram
     Row "1" --> "1" Variety : uses
     SeedStarter "1" --> "*" Feature : has
     SeedStarter "1" --> "1" Type : has
-
+```
 
 ## Funcionalidades principales del proyecto STSM (Spring + Thymeleaf)
 
@@ -90,6 +90,7 @@ sequenceDiagram
     Servicio-->>Controlador: Confirmación
     Controlador-->>Vista: Redirección o renderización de vista con datos actualizados
     Vista-->>Usuario: Página actualizada con nueva bandeja añadida
+```
 
 ## 📝 Notas adicionales
 
