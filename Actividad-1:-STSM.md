@@ -67,11 +67,6 @@ A continuación se definen las funcionalidades implementadas mediante diagramas 
 
 ```mermaid
 sequenceDiagram
-    participant Usuario
-    participant Vista (HTML - Thymeleaf)
-    participant Controlador (SeedStarterMngController)
-    participant Servicio (SeedStarterService)
-    participant Repositorio (SeedStarterRepository)
 
     Usuario->>Vista (seedstartermng.html): Solicita la página de gestión
     Vista->>Controlador: GET /seedstartermng
