@@ -4,7 +4,7 @@ Descargad el proyecto [STSM](https://github.com/dawncoll/stsm) y arrancadlo en l
 
 Este proyecto implementa una aplicación web para gestionar bandejas de cultivo de semillas ("SeedStarters") y está sacado del **repositorio oficial de Thymeleaf** para el siguiente tutorial: [Thymeleaf + Spring Tutorial 3.1](https://www.thymeleaf.org/doc/tutorials/3.1/thymeleafspring.html)
 
-Entrad en la web del tutorial y jugad con la aplicación
+Entrad en la web del tutorial y jugad con la aplicación.
 
 ## :open_file_folder: Diagramas de clase del modelo
 
