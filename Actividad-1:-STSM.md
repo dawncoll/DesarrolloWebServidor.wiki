@@ -44,10 +44,10 @@ classDiagram
         +COVERED
     }
 
-    SeedStarter "1" --> "*" Row : contains
-    Row "1" --> "1" Variety : uses
-    SeedStarter "1" --> "*" Feature : has
-    SeedStarter "1" --> "1" Type : has
+    SeedStarter "1" --> "*" Row : rows
+    Row "1" --> "1" Variety : variety
+    SeedStarter "1" --> "*" Feature : features
+    SeedStarter "1" --> "1" Type : type
 ```
 
 ## Funcionalidades principales del proyecto STSM (Spring + Thymeleaf)
@@ -81,7 +81,10 @@ sequenceDiagram
     Servicio-->>Controlador: Lista<SeedStarter>
     Controlador-->>Vista: Modelo con datos (bandejas, variedades, etc.)
     Vista-->>Usuario: Formulario para introducir nueva bandeja
+```
 
+```mermaid
+sequenceDiagram
     Usuario->>Vista: Rellena y envía el formulario
     Vista->>Controlador: POST /seedstartermng (formulario)
     Controlador->>Servicio: saveSeedStarter(SeedStarter)
