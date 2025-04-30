@@ -62,3 +62,13 @@
 </body>
 </html>
 ```
+
+---
+
+
+## Ventajas de Thymeleaf
+
+- Sintaxis intuitiva que se parece al HTML estándar.
+- Buena integración con Spring Boot.
+- Permite previsualizar plantillas sin necesidad del servidor.
+- Fácil de aprender para quienes ya conocen HTML.
