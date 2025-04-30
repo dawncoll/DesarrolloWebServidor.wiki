@@ -34,7 +34,9 @@ Haced una lista con todos los cambios que creéis que se deben realizar en la ap
 **Preguntas de reflexión:**
 
 - ¿Pueden estos cambios añadir errores nuevos en la aplicación?
-- ¿Pueden estos cambios romper funcionalidades ?
+- ¿Pueden estos cambios romper funcionalidades antiguas?
+- ¿Qué se puede hacer para validar que no se haya roto nada?
+- ¿Creéis que estos cambios se van a subir al repositorio git remoto sobre la rama principal del proyecto? ¿Por qué?
 
 
 ## Presentación:
