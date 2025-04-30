@@ -72,3 +72,9 @@
 - Buena integración con Spring Boot.
 - Permite previsualizar plantillas sin necesidad del servidor.
 - Fácil de aprender para quienes ya conocen HTML.
+
+---
+
+## Enlaces
+
+- [Página oficial Thymeleaf](https://www.thymeleaf.org/)
