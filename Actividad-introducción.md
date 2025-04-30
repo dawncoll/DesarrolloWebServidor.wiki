@@ -17,9 +17,10 @@ Dibujad un esquema simple que represente cómo imagináis que se organiza el bac
 **Ejemplo de esquema:** 
 
 ```mermaid
-Usuario -> Navegador
-Navegador -> Gestor de peticiones y respuestas
-Gestor de peticiones y respuestas -> BBDD
+sequenceDiagram
+Usuario -->> Navegador
+Navegador -->> Gestor de peticiones y respuestas
+Gestor de peticiones y respuestas -->> BBDD
 ```
 
 **Presentación:**
