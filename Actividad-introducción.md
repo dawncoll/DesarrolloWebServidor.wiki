@@ -18,7 +18,7 @@ Dibujad un esquema simple que represente cómo imagináis que se organiza el bac
 
 ```mermaid
 sequenceDiagram
-    Usuario->>Navegador: : Botón guardar dirección
+    Usuario->>Navegador: Botón guardar dirección
     Navegador->>Gestor de peticiones y respuestas: Petición POST guardar dirección
     Gestor de peticiones y respuestas->>BBDD: Persistir cambios
 ```
