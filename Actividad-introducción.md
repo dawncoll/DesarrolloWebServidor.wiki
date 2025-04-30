@@ -1,0 +1,27 @@
+#¿Cómo funciona el backend de una web?”
+
+Imaginad que estáis en un equipo de desarrollo. Vuestro cliente es una tienda online que quiere que al hacer clic en "modificar dirección de facturación", se actualice la base de datos y envíe un correo electrónico a la dirección email del usuario con la confirmación de que se ha modificado la dirección de facturación de la cuenta. ¿Cómo creéis que debería estar organizado ese sistema en el servidor?​
+
+En grupos de tres:
+
+Dibujad un esquema simple que represente cómo imagináis que se organiza el backend para gestionar esta funcionalidad.​
+
+**Preguntas de reflexión:**
+
+- ¿Dónde colocarías el código que recibe la petición del usuario?
+- ¿Dónde implementarías la lógica que valida si hay stock disponible?
+- ¿Dónde se realizaría la actualización de la base de datos?
+- ¿Cómo probarías que todo funciona correctamente?
+- ¿Qué problemas podrían surgir si todo ese código estuviera en un solo archivo?​
+
+**Ejemplo de esquema:** 
+
+```mermaid
+Usuario -> Navegador
+Navegador -> Gestor de peticiones y respuestas
+Gestor de peticiones y respuestas -> BBDD
+```
+
+**Presentación:**
+
+Preparad una breve explicación (3-5 minutos) para compartir vuestras ideas con el resto de la clase.
