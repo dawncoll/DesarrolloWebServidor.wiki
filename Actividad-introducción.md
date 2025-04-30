@@ -1,4 +1,4 @@
-#¿Cómo funciona el backend de una web?”
+# ¿Cómo funciona el backend de una web?”
 
 Imaginad que estáis en un equipo de desarrollo. Vuestro cliente es una tienda online que quiere que al hacer clic en "modificar dirección de facturación", se actualice la base de datos y envíe un correo electrónico a la dirección email del usuario con la confirmación de que se ha modificado la dirección de facturación de la cuenta. ¿Cómo creéis que debería estar organizado ese sistema en el servidor?​
 
