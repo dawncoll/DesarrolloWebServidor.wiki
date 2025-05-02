@@ -63,7 +63,7 @@ A continuación se definen las funcionalidades implementadas mediante diagramas 
 
 ---
 
-### 📈 Diagrama de secuencia (Mermaid)
+### 📈 Diagrama de secuencia
 
 ```mermaid
 sequenceDiagram
