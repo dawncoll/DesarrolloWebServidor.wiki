@@ -47,7 +47,7 @@ Un **pull request (PR)** es una solicitud para que el código que se ha desarrol
 4. **Abrir un Pull Request desde GitHub**
    - Ir al repositorio en GitHub y hacer clic en **"Compare & pull request"**.
    - Añadir título y descripción clara del cambio.
-   - Asignar revisores (compañeros/as del equipo).
+   - Asignar revisores (compañeros/as de clase).
 
 5. **Revisión por parte del equipo**
    - Los revisores leen el código, hacen comentarios y sugieren mejoras.
