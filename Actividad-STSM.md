@@ -140,12 +140,6 @@ En el código base se encuentra definida la entidad Variety, así como su reposi
 
 ```mermaid
 sequenceDiagram
-    participant U as Usuario
-    participant VC as VarietyController
-    participant VS as VarietyService
-    participant VR as VarietyRepository
-    participant V as Vista (Thymeleaf)
-
     Usuario->>Vista: Solicitar listado de variedades (GET)
     Vista->>VarietyController: GET /varieties
     VarietyController->>VarietyService: findAll()
