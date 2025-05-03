@@ -55,18 +55,18 @@ graph LR
 
 #### Código duplicado exacto
 
-- Ejemplo: Dos métodos distintos tienen el mismo bloque de instrucciones.
-- Consecuencia: Dificulta el mantenimiento. Cambios futuros deben replicarse.
-- Solución: Extraer el bloque común en un método reutilizable.
+- **Ejemplo**: Dos métodos distintos tienen el mismo bloque de instrucciones.
+- **Consecuencia**: Dificulta el mantenimiento. Cambios futuros deben replicarse.
+- **Solución**: Extraer el bloque común en un método reutilizable.
 
 #### Métodos demasiado largos
 
-- Consecuencia: Código difícil de leer, probar y mantener.
-- Solución: Dividir el método en funciones auxiliares con responsabilidades claras.
+- **Consecuencia**: Código difícil de leer, probar y mantener.
+- **Solución**: Dividir el método en funciones auxiliares con responsabilidades claras.
 
 #### If anidados múltiples (alta complejidad ciclomática)
 
-- Ejemplo:
+- **Ejemplo**:
 
 ```
 if (a > 0) {
@@ -78,12 +78,12 @@ if (a > 0) {
 }
 ```
 
-- Consecuencia: Código propenso a errores y difícil de probar.
-- Solución: Usar guard clauses, patrones como strategy, o simplificar condiciones.
+- **Consecuencia**: Código propenso a errores y difícil de probar.
+- **Solución**: Usar guard clauses, patrones como strategy, o simplificar condiciones.
 
 #### Mal uso de excepciones
 
-- Ejemplo:
+- **Ejemplo**:
 
 ```
 try {
@@ -93,12 +93,12 @@ try {
 }
 ```
 
-- Consecuencia: Oculta errores específicos, dificulta el diagnóstico.
-- Solución: Capturar excepciones concretas (IOException, SQLException...).
+- **Consecuencia**: Oculta errores específicos, dificulta el diagnóstico.
+- **Solución**: Capturar excepciones concretas (IOException, SQLException...).
 
 ####  Código muerto
 
-- Ejemplo:
+- **Ejemplo**:
 
 ```
 if (false) {
@@ -106,8 +106,8 @@ if (false) {
 }
 ```
 
-- Consecuencia: Aumenta el tamaño del código sin aportar funcionalidad.
-- Solución: Eliminarlo.
+- **Consecuencia**: Aumenta el tamaño del código sin aportar funcionalidad.
+- **Solución**: Eliminarlo.
 
 ## Buenas prácticas
 
