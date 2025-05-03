@@ -35,9 +35,40 @@ Instalación recomendada por Marketplace.
 - Muestra advertencias y errores en el panel de "Problems".
 - Se pueden ver sugerencias para mejorar el código directamente en el editor.
 
+---
+
 ## SonarCloud
 
-**blablabla pendiente**
+Una de las formas más eficaces de garantizar la **calidad del código** desde el inicio es mediante la **Integración Continua (CI)**, que permite automatizar tareas repetitivas como la compilación, ejecución de pruebas, empaquetado y análisis de calidad. SonarCloud permite realizar análisis automáticos desde distintas herramientas de CI del mercado, como GitHub Actions, GitLab CI/CD, Jenkins, Circle CI, Azure DevOps, etc.
+
+## ¿Qué es un flujo de Integración Continua (CI)?
+
+Un **flujo de CI** (Continuous Integration) es un proceso automatizado que se ejecuta cada vez que se produce un cambio en el código fuente de una aplicación, normalmente al hacer un *push* o *pull request* a un repositorio.
+
+Las tareas típicas de un flujo CI incluyen:
+
+- Compilación del código
+- Ejecución de pruebas automáticas
+- Empaquetado de la aplicación (build)
+- Análisis de calidad y seguridad del código
+
+Este proceso permite detectar errores de forma temprana y mantener la calidad del software de forma constante a lo largo del desarrollo.
+
+## ¿Cómo se integra SonarCloud en un flujo de CI?
+
+Cuando se utiliza **GitHub Actions** como sistema de CI, es posible incluir SonarCloud como un paso del flujo de trabajo. De este modo, **cada vez que se hace un push al repositorio, se desencadena un análisis automático del código**.
+
+### El flujo típico con SonarCloud incluye:
+
+- **Checkout del código** desde el repositorio.
+- **Compilación** del proyecto para asegurarse de que se puede construir correctamente.
+- **Ejecución de pruebas** automáticas para verificar que el código funciona como se espera.
+- **Empaquetado del código** (por ejemplo, generar un `.jar`, `.war` o bundle de producción).
+- **Análisis con SonarCloud**, que recopila métricas y muestra un informe detallado en su interfaz web.
+
+Este análisis proporciona retroalimentación inmediata al equipo de desarrollo sobre la calidad del nuevo código incorporado.
+
+---
 
 ## Ejemplos de Resultados de Análisis y su Interpretación
 
