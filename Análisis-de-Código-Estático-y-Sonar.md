@@ -20,9 +20,9 @@ graph TD
     B --> D[Dashboard de Calidad]
 ```
 
-- **SonarLint**: Plugin que analiza el código en tiempo real dentro del IDE (como Eclipse).
+- **SonarLint**: Plugin que analiza el código en tiempo real dentro del IDE.
 - **SonarQube**: Plataforma autohospedada para análisis y reportes.
-- **SonarCloud**: Versión en la nube de SonarQube, ideal para proyectos abiertos o pequeños equipos.
+- **SonarCloud**: Versión en la nube de SonarQube.
 
 ## SonarLint en Eclipse
 
