@@ -15,7 +15,7 @@ Sonar (SonarQube, SonarCloud y SonarLint) es un conjunto de herramientas para el
 
 ```mermaid
 graph TD
-    A[SonarLint (IDE)] --> B[SonarQube o SonarCloud]
+    A[SonarLint] --> B[SonarQube o SonarCloud]
     C[Repositorio de Codigo] --> B
     B --> D[Dashboard de Calidad]
 ```
