@@ -21,22 +21,17 @@ Finalmente, poned en común vuestro análisis con el resto del grupo.
 Tras haber trabajado con SonarLint en local y haber observado el análisis automático del proyecto Antipattern mediante SonarCloud en GitHub Actions, elaborad una tabla comparativa en la que se recojan y comenten los siguientes aspectos:
 
 
+### 🧩 Tabla comparativa: SonarLint vs SonarCloud
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Aspecto evaluado | ¿Detectado por SonarLint? | ¿Detectado por SonarCloud? | Comentario / Reflexión
--- | -- | -- | --
-Variables no utilizadas |  |  |  
-Malas prácticas en métodos |  |  |  
-Código duplicado |  |  | ¿Se cumple el umbral?
-Problemas de cobertura de tests |  |  | ¿Cómo se mide?
-Complejidad ciclomática |  |  | ¿Por qué es útil saberlo?
-Vulnerabilidades de seguridad |  |  | ¿Qué tipos detecta?
+| Aspecto evaluado                | ¿Detectado por SonarLint? | ¿Detectado por SonarCloud? | Comentario / Reflexión                                   |
+|--------------------------------|----------------------------|-----------------------------|----------------------------------------------------------|
+| Variables no utilizadas        |                            |                             |                                                          |
+| Malas prácticas en métodos     |                            |                             | ¿Qué se considera una mala práctica en este contexto?    |
+| Código duplicado               |                            |                             | ¿Se cumple el umbral mínimo (10 líneas, 100 tokens)?     |
+| Problemas de cobertura de tests|                            |                             | SonarLint no evalúa tests, SonarCloud usa informes de cobertura |
+| Complejidad ciclomática        |                            |                             | Informa sobre métodos difíciles de entender o mantener   |
+| Vulnerabilidades de seguridad  |                            |                             | Solo SonarCloud detecta vulnerabilidades de seguridad     |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 
 Preguntas de reflexión grupal:
