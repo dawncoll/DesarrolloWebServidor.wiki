@@ -16,3 +16,35 @@ Ahora estudiad el código del proyecto y decidid si hay más problemas de diseñ
 
 Finalmente, poned en común vuestro análisis con el resto del grupo.
 
+## SonarCloud
+
+Tras haber trabajado con SonarLint en local y haber observado el análisis automático del proyecto Antipattern mediante SonarCloud en GitHub Actions, elaborad una tabla comparativa en la que se recojan y comenten los siguientes aspectos:
+
+
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Aspecto evaluado | ¿Detectado por SonarLint? | ¿Detectado por SonarCloud? | Comentario / Reflexión
+-- | -- | -- | --
+Variables no utilizadas |  |  |  
+Malas prácticas en métodos |  |  |  
+Código duplicado |  |  | ¿Se cumple el umbral?
+Problemas de cobertura de tests |  |  | ¿Cómo se mide?
+Complejidad ciclomática |  |  | ¿Por qué es útil saberlo?
+Vulnerabilidades de seguridad |  |  | ¿Qué tipos detecta?
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+
+Preguntas de reflexión grupal:
+
+- ¿Qué tipo de errores ha sido más fácil de detectar con SonarLint? ¿Y con SonarCloud?
+- ¿Creéis que estas herramientas detectan todos los errores importantes en un proyecto?
+- ¿Qué limitaciones habéis observado en la detección de duplicaciones de código?
+- ¿Qué rol creéis que deben jugar estas herramientas dentro de un equipo de desarrollo profesional?
+- ¿Qué riesgos puede tener confiar únicamente en herramientas automáticas?
+
+Finalmente, poned en común vuestro análisis con el resto del grupo.
