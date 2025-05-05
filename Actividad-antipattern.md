@@ -18,10 +18,9 @@ Finalmente, poned en común vuestro análisis con el resto del grupo.
 
 ## SonarCloud
 
-Tras haber trabajado con SonarLint en local y haber observado el análisis automático del proyecto Antipattern mediante SonarCloud en GitHub Actions, elaborad una tabla comparativa en la que se recojan y comenten los siguientes aspectos:
+Tras haber trabajado con SonarLint en local y haber observado el análisis automático del proyecto Antipattern mediante SonarCloud en GitHub Actions, rellenad la tabla comparativa en la que se recojan y comenten los siguientes aspectos:
 
-
-### 🧩 Tabla comparativa: SonarLint vs SonarCloud
+###  Tabla comparativa: SonarLint vs SonarCloud
 
 | Aspecto evaluado                | ¿Detectado por SonarLint? | ¿Detectado por SonarCloud? | Comentario / Reflexión                                   |
 |--------------------------------|----------------------------|-----------------------------|----------------------------------------------------------|
