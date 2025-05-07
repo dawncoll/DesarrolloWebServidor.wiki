@@ -105,7 +105,6 @@ El cliente de la aplicación STSM ha pedido un evolutivo nuevo. Se debe ampliar 
 
 - Visualizar todas las variedades existentes.
 - Añadir nuevas variedades mediante un formulario.
-- Eliminar variedades existentes.
 
 ### Contexto
 
