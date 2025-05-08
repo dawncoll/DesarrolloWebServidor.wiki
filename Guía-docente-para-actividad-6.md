@@ -2,7 +2,7 @@
 
 A la hora de afrontar un nuevo desarrollo se recomienda seguir estos pasos:
 
-1, Antes de empezar a codificar se debe tener claro qué se necesita y el diseño que se va a realizar (distribución de funciones por clases, patrones, etc.).
+1. Antes de empezar a codificar se debe tener claro qué se necesita y el diseño que se va a realizar (distribución de funciones por clases, patrones, etc.).
 
 2. Todos los componentes desarrollados deben ir acompañados de sus pruebas automatizadas, por ahora todas del tipo unitarias ya que son las que se han trabajado en clase. Dependiendo de los resultados de las pruebas, se aplican las correcciones pertinentes. 
 
